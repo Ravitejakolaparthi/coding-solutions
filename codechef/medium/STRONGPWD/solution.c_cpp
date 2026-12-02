@@ -12,8 +12,8 @@ int main()
         string s;
         cin >> s;
         for(int i = 1;i<t;i++){
-            char a = s[i-1];
-            char b = s[i];
+            int a = s[i-1];
+            int b = s[i];
             if(c==3){
                 s[i-1] = '1';
                 o++;
