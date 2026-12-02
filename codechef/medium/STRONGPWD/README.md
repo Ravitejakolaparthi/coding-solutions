@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:23:03.424Z  
+**Submitted:** 2026-12-02T15:27:08.201Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -82,12 +82,14 @@ int main()
         string s;
         cin >> s;
         for(int i = 1;i<t;i++){
+            char a = s[i-1];
+            char b = s[i];
             if(c==3){
                 s[i-1] = '1';
                 o++;
                 c=1;
             }
-            if(s[i-1] == s[i]){
+            if(a == b){
                 c++;
             }
           
