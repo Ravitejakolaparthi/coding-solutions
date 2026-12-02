@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:59:51.891Z  
+**Submitted:** 2026-12-02T15:01:40.156Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -76,7 +76,7 @@ int main()
     {
         int n;
         cin >>n;
-        vector<int>v(n+1,0);
+        vector<int>v(n+2,0);
         
         for(int j = 1;j<=n;j++){
         for(int i = 1;i<=n;i++){
@@ -90,7 +90,7 @@ int main()
         }
             if(v[j] == 1)
             {
-            if(v[j] == 1)
+            if(v[j+1] == 1)
             v[j+1] = 0;
             else
             v[j+1] = 1;
