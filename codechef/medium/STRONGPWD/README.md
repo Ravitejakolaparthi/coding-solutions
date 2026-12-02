@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:31:04.557Z  
+**Submitted:** 2026-12-02T15:30:19.685Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -87,20 +87,19 @@ int main()
             if(a == b){
                 c++;
                 if(c == 3){
-                    s[i] = '#';
+                    if(s[i] == '0')
+                        s[i] = '1';
+                    else
+                        s[i] = '0';
                     o++;
                     c = 1;
                 }
-            }
-            else{
-                c = 1;
-            }
+        }
         }
         cout << o<<endl;
     }
     return 0;
 }
-
 ```
 
 ---
