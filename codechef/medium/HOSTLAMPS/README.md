@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:52:15.513Z  
+**Submitted:** 2026-12-02T14:59:51.891Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -89,9 +89,14 @@ int main()
             }
         }
             if(v[j] == 1)
+            {
+            if(v[j] == 1)
+            v[j+1] = 0;
+            else
             v[j+1] = 1;
+            }
         }
-     int     count = 0;
+       int  count = 0;
         for(int i = 1;i<=n;i++){
         {
             if(v[i] == 1)
