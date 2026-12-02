@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:20:52.828Z  
+**Submitted:** 2026-12-02T15:22:43.733Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -85,6 +85,7 @@ int main()
             if(c==3){
                 s[i-1] = '1';
                 o++;
+                c=1;
             }
             if(s[i-1] == s[i]){
                 c++;
