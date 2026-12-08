@@ -24,9 +24,7 @@ public:
         for(int i = 0;i<n;i++){
             absavg[i] = abs(avg1[i] - avg2[i]);
         }
-        for(int i = 0;i<n;i++){
-            cout << absavg[i] << " ";
-        }
+      
         auto it = min_element(absavg.begin(),absavg.end());
         int minabsavg = it - absavg.begin();
         return minabsavg;
