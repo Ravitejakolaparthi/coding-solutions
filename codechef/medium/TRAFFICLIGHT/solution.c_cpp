@@ -2,28 +2,6 @@
 using namespace std;
 int main()
 {
-    int g,r,t;
-    cin >> g >>r >>t;
-    string s1 = "Green";
-    string s2 = "RED";
-    int co = 0;
-    string color = s1;
-    while(1){
-      
-        color = s1;
-            if(co == t){
-            break;
-        }
-        co += g;
-      
-        color = s2;
-          if(co == t){
-            break;
-        }
-        co += r;
-        
-        
-    }
-    cout << color <<endl;
+    
     return 0;
 }
