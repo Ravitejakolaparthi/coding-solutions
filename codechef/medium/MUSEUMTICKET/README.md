@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:03:05.808Z  
+**Submitted:** 2026-12-09T15:03:55.756Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -62,6 +62,7 @@ using namespace std;
 int main()
 {
     int t;
+    cin >> t;
     while(t--){
         int n;
         cin >> n;
@@ -77,11 +78,11 @@ int main()
                 s+=m;
             }
             else{
-                m = v[i]
+                m = v[i];
                 s+=m;
             }
         }
-        cout << m <<endl;
+        cout << s <<endl;
     }
     
     return 0;
