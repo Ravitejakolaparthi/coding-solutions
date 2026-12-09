@@ -11,10 +11,11 @@ int main()
     while(1){
       
         color = s1;
-        co += g;
-          if(co == t){
+            if(co == t){
             break;
         }
+        co += g;
+      
         color = s2;
           if(co == t){
             break;
