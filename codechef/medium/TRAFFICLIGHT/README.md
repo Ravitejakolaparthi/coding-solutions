@@ -61,16 +61,35 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T16:04:46.818Z  
+**Submitted:** 2026-12-09T16:05:02.412Z  
 
 ```c_cpp
-#include <bits/stdc++.h>
+#include <iostream>
+#include <string>
 using namespace std;
-int main()
-{
-    
+
+int main() {
+    int g, r, t;
+    cin >> g >> r >> t;
+    string s1 = "GREEN";
+    string s2 = "RED";
+    int co = 0;
+    string color = s1;
+
+    while (co <= t) {
+        color = s1;
+        co += g;
+        if (co > t) break;
+
+        color = s2;
+        co += r;
+        if (co > t) break;
+    }
+
+    cout << color << endl;
     return 0;
 }
+
 ```
 
 ---
