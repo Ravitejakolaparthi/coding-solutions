@@ -8,18 +8,14 @@ int main()
     string s2 = "RED";
     int co = 0;
     string color = s1;
-    while(1){
+    while(co != t){
       
         color = s1;
-            if(co == t){
-            break;
-        }
+       
         co += g;
       
         color = s2;
-          if(co == t){
-            break;
-        }
+        
         co += r;
         
         
