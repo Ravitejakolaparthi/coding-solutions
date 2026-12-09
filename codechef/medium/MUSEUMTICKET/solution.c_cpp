@@ -3,6 +3,7 @@ using namespace std;
 int main()
 {
     int t;
+    cin >> t;
     while(t--){
         int n;
         cin >> n;
@@ -18,11 +19,11 @@ int main()
                 s+=m;
             }
             else{
-                m = v[i]
+                m = v[i];
                 s+=m;
             }
         }
-        cout << m <<endl;
+        cout << s <<endl;
     }
     
     return 0;
