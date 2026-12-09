@@ -56,14 +56,40 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:21:25.306Z  
+**Submitted:** 2026-12-09T15:28:15.600Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 int main()
 {
-    
+    int t;
+    cin >> t;
+    while(t--){
+        int n;
+        cin >> n;
+        vector<int>v(n),ans(n);
+        int m=999;
+        for(int i = 0;i<n;i++){
+            cin >> v[i];
+            m = min(m,v[i]);
+        }
+        for(int i = 0;i<n;i++){
+            if(v[i] > 2*m){
+                ans[i] = 2*m;
+            }else if(v[i] == m){
+                ans[i] = m;
+            }
+            else{
+                ans[i] = v[i];
+            }
+        }
+        int sum = 0;
+        for(int i = 0;i<n;i++){
+            sum += ans[i];
+        }
+        cout << sum<<endl;
+    }
     return 0;
 }
 ```
