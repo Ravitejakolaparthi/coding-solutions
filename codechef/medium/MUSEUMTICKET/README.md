@@ -54,13 +54,35 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:55:40.067Z  
+**Submitted:** 2026-12-09T15:03:05.808Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 int main()
 {
+    int t;
+    while(t--){
+        int n;
+        cin >> n;
+        int s = 0;
+        vector<int>v(n);
+        for(int i = 0;i<n;i++){
+            cin >> v[i];
+        }
+        s += v[0];
+        int m = v[0];
+        for(int i = 1;i<n;i++){
+            if(v[i] > m){
+                s+=m;
+            }
+            else{
+                m = v[i]
+                s+=m;
+            }
+        }
+        cout << m <<endl;
+    }
     
     return 0;
 }
