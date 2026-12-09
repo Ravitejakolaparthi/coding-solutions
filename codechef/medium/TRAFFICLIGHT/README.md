@@ -61,7 +61,7 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:06:54.278Z  
+**Submitted:** 2026-12-09T15:05:01.295Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
