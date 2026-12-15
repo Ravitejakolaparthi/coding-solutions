@@ -13,7 +13,7 @@ class Solution {
 public:
     TreeNode * constructTree(vector<int>&postorder,int Pstart,int Pend,vector<int>&preorder,int pStart,int pEnd,map<int,int>&mpp)
     {
-        if(Pstart <= Pend || pStart > pEnd) return NULL;
+        if(Pstart < Pend || pStart > pEnd) return NULL;
         TreeNode * Node  = new TreeNode(preorder[pStart]);
         if(pStart == pEnd) return Node; 
         int correctNode = preorder[pStart+1];
@@ -21,7 +21,7 @@ public:
         int numsleft = currNode - Pend+1;
 
         Node->left = constructTree(postorder,currNode,Pend,preorder,pStart+1,pStart+numsleft,mpp);
-        Node->right = constructTree(postorder,Pstart-1,Pstart-1-currNode,preorder,pStart+numsleft+1,pEnd,mpp);
+        Node->right = constructTree(postorder,Pstart-1,currNode+1,preorder,pStart+numsleft+1,pEnd,mpp);
         return Node; 
 
     }
