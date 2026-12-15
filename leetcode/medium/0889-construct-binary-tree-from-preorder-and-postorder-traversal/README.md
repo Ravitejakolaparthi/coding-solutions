@@ -43,9 +43,9 @@ Output: [1]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms  
-**Memory:** 8.5 MB  
-**Submitted:** 2026-12-15T09:19:13.802Z  
+**Runtime:** 3 ms (beats 51.47%)  
+**Memory:** 28.8 MB (beats 7.23%)  
+**Submitted:** 2026-12-15T09:27:49.029Z  
 
 ```cpp
 /**
@@ -63,7 +63,7 @@ class Solution {
 public:
     TreeNode * constructTree(vector<int>&postorder,int Pstart,int Pend,vector<int>&preorder,int pStart,int pEnd,map<int,int>&mpp)
     {
-        if(Pstart <= Pend || pStart > pEnd) return NULL;
+        if(Pstart < Pend || pStart > pEnd) return NULL;
         TreeNode * Node  = new TreeNode(preorder[pStart]);
         if(pStart == pEnd) return Node; 
         int correctNode = preorder[pStart+1];
@@ -71,7 +71,7 @@ public:
         int numsleft = currNode - Pend+1;
 
         Node->left = constructTree(postorder,currNode,Pend,preorder,pStart+1,pStart+numsleft,mpp);
-        Node->right = constructTree(postorder,Pstart-1,Pstart-1-currNode,preorder,pStart+numsleft+1,pEnd,mpp);
+        Node->right = constructTree(postorder,Pstart-1,currNode+1,preorder,pStart+numsleft+1,pEnd,mpp);
         return Node; 
 
     }
